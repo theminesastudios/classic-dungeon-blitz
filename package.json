@@ -1,6 +1,6 @@
 {
     "name": "classic-dungeon-blitz",
-    "version": "1.5.22",
+    "version": "1.5.23",
     "description": "classic-dungeon-blitz — archived Dungeon Blitz fan revival (v1.5.22)",
     "main": "index.js",
     "scripts": {
